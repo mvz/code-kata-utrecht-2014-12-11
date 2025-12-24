@@ -1,7 +1,7 @@
 require 'test_helper'
 require 'life'
 
-class LifeTest < MiniTest::Test
+class LifeTest < Minitest::Test
   def test_hello
     pass
   end
